@@ -1,0 +1,80 @@
+:root {
+  --navy-dark: #172d40;
+  --navy: #20384b;
+  --gold: #d5b17b;
+  --cream: #f8f5ef;
+  --card-bg: rgba(32, 56, 75, 0.55);
+  --border-soft: rgba(213, 177, 123, 0.28);
+}
+
+/* Main container spacing */
+.block-container {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+/* Hero / Title styling */
+h1 {
+  color: var(--gold) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+}
+
+/* Sidebar look */
+section[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, var(--navy-dark) 0%, var(--navy) 100%);
+  border-right: 1px solid var(--border-soft);
+}
+
+section[data-testid="stSidebar"] .stButton > button {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+  background-color: rgba(23, 45, 64, 0.85);
+  color: var(--cream);
+  font-weight: 500;
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+  transform: translateY(-1px);
+  border-color: var(--gold);
+  background-color: rgba(213, 177, 123, 0.16);
+  color: var(--gold);
+}
+
+/* Sample question buttons */
+div[data-testid="stHorizontalBlock"] .stButton > button {
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: var(--card-bg);
+  color: var(--cream);
+  padding: 0.65rem 0.9rem;
+  transition: all 0.2s ease;
+}
+
+div[data-testid="stHorizontalBlock"] .stButton > button:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+/* Chat messages */
+div[data-testid="stChatMessage"] {
+  border-radius: 14px;
+  border: 1px solid rgba(213, 177, 123, 0.16);
+  background: var(--card-bg);
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Chat input box */
+div[data-testid="stChatInput"] textarea {
+  border-radius: 12px !important;
+  border: 1px solid var(--border-soft) !important;
+}
+
+div[data-testid="stChatInput"] textarea:focus {
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 0 1px var(--gold) !important;
+}
