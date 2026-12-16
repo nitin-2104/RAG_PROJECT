@@ -21,3 +21,12 @@ OPENAI_CHAT_MODEL=your_chat_model
 QDRANT_URL=your_qdrant_cloud_url
 QDRANT_API_KEY=your_qdrant_api_key
 QDRANT_COLLECTION=learning_rag
+
+```
+
+## Running Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
